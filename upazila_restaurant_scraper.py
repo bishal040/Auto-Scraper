@@ -555,6 +555,8 @@ def main():
     parser.add_argument("--district", default="")
     parser.add_argument("--upazila-key", default="")
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--forever", action="store_true", help="Keep claiming cells continuously until stopped or queue empty")
+    parser.add_argument("--recycle-every", type=int, default=15, help="Restart Chrome every N cells to prevent memory leaks")
     parser.add_argument("--max-results", type=int, default=60)
     parser.add_argument("--keywords", default="restaurant", help="Comma-separated business keywords to rotate per grid cell")
     parser.add_argument("--query-template", default="{keyword} in {upazila} {postcode}, {district}, Bangladesh")
@@ -746,64 +748,119 @@ def main():
         log(f"DONE {area_label}: scraped={len(cell_leads)}, added={added} new, skipped={dups} dupes")
         return "ok"
 
-    def iterate_jobs(page: Optional[Page]):
-        max_cells = args.limit if args.limit and args.limit > 0 else 5000
-        if remote_claim_mode:
-            for idx in range(1, max_cells + 1):
-                if STOP_REQUESTED:
-                    break
-                job = claim_next_remote_job()
-                if not job:
-                    log("No more pending cells to claim from CRM. All done!")
-                    break
-                log(f"--- [{idx}] Claimed {job['upazilaKey']} (worker={worker_name}) ---")
-                try:
-                    status = run_cell(job, page)
-                    if status == "blocked":
-                        log("Stopped cleanly due to anti-bot/CAPTCHA guard.")
+    def launch_browser_page(p):
+        browser = p.chromium.launch(
+            channel="chrome",
+            headless=args.headless,
+            args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+        )
+        context = browser.new_context(
+            viewport={"width": 1366, "height": 900},
+            locale="en-US",
+            timezone_id="Asia/Dhaka",
+            user_agent=(
+                "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+            ),
+        )
+        return browser, context.new_page()
+
+    def iterate_jobs(p_instance=None):
+        browser = None
+        page = None
+        cells_since_launch = 0
+        recycle_n = max(1, args.recycle_every)
+
+        def ensure_page(force_restart: bool = False):
+            nonlocal browser, page, cells_since_launch
+            if args.engine == "serper" or p_instance is None:
+                return None
+            if force_restart or page is None or cells_since_launch >= recycle_n:
+                if browser is not None:
+                    try:
+                        browser.close()
+                    except Exception:
+                        pass
+                    time.sleep(1.5)
+                log("Launching fresh Chrome session...")
+                browser, page = launch_browser_page(p_instance)
+                cells_since_launch = 0
+            return page
+
+        try:
+            if remote_claim_mode:
+                idx = 0
+                infinite = args.forever or args.limit == 0
+                max_cells = 10**9 if infinite else args.limit
+                while idx < max_cells and not STOP_REQUESTED:
+                    idx += 1
+                    try:
+                        job = claim_next_remote_job()
+                    except Exception as e:
+                        log(f"Network error claiming next cell ({e}); retrying in 15s...")
+                        time.sleep(15)
+                        continue
+
+                    if not job:
+                        if args.forever:
+                            log("Queue currently empty. Waiting 60s for new/reset cells...")
+                            time.sleep(60)
+                            continue
+                        log("No more pending cells to claim from CRM. All done!")
                         break
-                except Exception as e:
-                    log(f"FAILED {job['upazilaKey']}: {e}")
-                    mark_job(job["upazilaKey"], "failed", str(e)[:300])
-                if not STOP_REQUESTED and idx < max_cells:
-                    time.sleep(random.uniform(1.5, 3.0))
-        else:
-            for idx, job in enumerate(jobs, start=1):
-                if STOP_REQUESTED:
-                    break
-                log(f"--- [{idx}/{len(jobs)}] {job['upazilaKey']} ---")
-                try:
-                    status = run_cell(job, page)
-                    if status == "blocked":
-                        log("Stopped cleanly due to anti-bot/CAPTCHA guard.")
+
+                    log(f"--- [{idx}] Claimed {job['upazilaKey']} (worker={worker_name}) ---")
+                    try:
+                        active_page = ensure_page()
+                        status = run_cell(job, active_page)
+                        cells_since_launch += 1
+                        if status == "blocked":
+                            log("Stopped cleanly due to anti-bot/CAPTCHA guard.")
+                            break
+                    except Exception as e:
+                        log(f"FAILED {job['upazilaKey']}: {e}")
+                        try:
+                            mark_job(job["upazilaKey"], "failed", str(e)[:300])
+                        except Exception:
+                            pass
+                        # Recycle browser in case Chrome crashed
+                        ensure_page(force_restart=True)
+
+                    if not STOP_REQUESTED and idx < max_cells:
+                        time.sleep(random.uniform(1.5, 3.0))
+            else:
+                for idx, job in enumerate(jobs, start=1):
+                    if STOP_REQUESTED:
                         break
-                except Exception as e:
-                    log(f"FAILED {job['upazilaKey']}: {e}")
-                    mark_job(job["upazilaKey"], "failed", str(e)[:300])
-                if idx < len(jobs) and not STOP_REQUESTED:
-                    time.sleep(random.uniform(1.5, 3.0))
+                    log(f"--- [{idx}/{len(jobs)}] {job['upazilaKey']} ---")
+                    try:
+                        active_page = ensure_page()
+                        status = run_cell(job, active_page)
+                        cells_since_launch += 1
+                        if status == "blocked":
+                            log("Stopped cleanly due to anti-bot/CAPTCHA guard.")
+                            break
+                    except Exception as e:
+                        log(f"FAILED {job['upazilaKey']}: {e}")
+                        try:
+                            mark_job(job["upazilaKey"], "failed", str(e)[:300])
+                        except Exception:
+                            pass
+                        ensure_page(force_restart=True)
+                    if idx < len(jobs) and not STOP_REQUESTED:
+                        time.sleep(random.uniform(1.5, 3.0))
+        finally:
+            if browser is not None:
+                try:
+                    browser.close()
+                except Exception:
+                    pass
 
     if args.engine == "serper":
         iterate_jobs(None)
     else:
         with sync_playwright() as p:
-            browser = p.chromium.launch(
-                channel="chrome",
-                headless=args.headless,
-                args=["--disable-blink-features=AutomationControlled", "--no-sandbox"],
-            )
-            context = browser.new_context(
-                viewport={"width": 1366, "height": 900},
-                locale="en-US",
-                timezone_id="Asia/Dhaka",
-                user_agent=(
-                    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-                    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-                ),
-            )
-            page = context.new_page()
-            iterate_jobs(page)
-            browser.close()
+            iterate_jobs(p)
 
     if args.sync_vault and total_new_added > 0 and not STOP_REQUESTED:
         log("Syncing Hot leads to Excel & Obsidian Vault...")

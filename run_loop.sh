@@ -4,7 +4,7 @@ set -u
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT_DIR" || exit 1
 
-INTERVAL_SECONDS="${INTERVAL_SECONDS:-7200}" # default 2 hours between batches
+INTERVAL_SECONDS="${INTERVAL_SECONDS:-60}" # short 60s cooldown between batches
 
 echo "=== Starting Continuous Auto-Scraper Loop (every ${INTERVAL_SECONDS}s) ===" >> "$ROOT_DIR/scraper/scraper.log"
 
