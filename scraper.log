@@ -1,0 +1,426 @@
+
+=== Auto-Scraper Run Started at 2026-12-04T14:24:56.733Z ===
+Command: python3 /Users/istiakahmmedbishal/Desktop/JobHunt/scraper/upazila_restaurant_scraper.py --direct-mongo --crm-url http://127.0.0.1:3000 --grid-mode postcode --engine playwright_xhr --limit 25 --max-results 60 --keywords "restaurant,biryani,cafe,fast food, sweetshop" --query-template "{keyword} in {upazila} {postcode}, {district}, Bangladesh" --headless
+/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[20:24:57] Starting playwright_xhr | worker=Istiaks-MacBook-Air.local | grid=postcode | cells=25 | keywords=['restaurant', 'biryani', 'cafe', 'fast food', 'sweetshop'] | direct_mongo=True
+[20:25:00] --- [1/25] pc::Barishal::8200::Barisal Sadar ---
+[20:25:00]   Query: 'restaurant in Barisal Sadar 8200, Barishal, Bangladesh'
+[20:25:15]   Query: 'biryani in Barisal Sadar 8200, Barishal, Bangladesh'
+[20:25:29]   Query: 'cafe in Barisal Sadar 8200, Barishal, Bangladesh'
+[20:25:43]   Query: 'fast food in Barisal Sadar 8200, Barishal, Bangladesh'
+[20:25:57]   Query: 'sweetshop in Barisal Sadar 8200, Barishal, Bangladesh'
+[20:26:06] DONE Barisal Sadar (Barishal): scraped=172, added=12 new, skipped=160 dupes
+[20:26:08] --- [2/25] pc::Barishal::8201::Bukhainagar ---
+[20:26:08]   Query: 'restaurant in Bukhainagar 8201, Barishal, Bangladesh'
+[20:26:23]   Query: 'biryani in Bukhainagar 8201, Barishal, Bangladesh'
+[20:26:42]   Query: 'cafe in Bukhainagar 8201, Barishal, Bangladesh'
+[20:26:55]   Query: 'fast food in Bukhainagar 8201, Barishal, Bangladesh'
+[20:27:19]   Query: 'sweetshop in Bukhainagar 8201, Barishal, Bangladesh'
+[20:27:39] DONE Bukhainagar (Barishal): scraped=116, added=3 new, skipped=113 dupes
+[20:27:42] --- [3/25] pc::Barishal::8202::Saheberhat ---
+[20:27:42]   Query: 'restaurant in Saheberhat 8202, Barishal, Bangladesh'
+[20:27:55]   Query: 'biryani in Saheberhat 8202, Barishal, Bangladesh'
+[20:28:10]   Query: 'cafe in Saheberhat 8202, Barishal, Bangladesh'
+[20:28:26]   Query: 'fast food in Saheberhat 8202, Barishal, Bangladesh'
+[20:28:43]   Query: 'sweetshop in Saheberhat 8202, Barishal, Bangladesh'
+[20:28:58] DONE Saheberhat (Barishal): scraped=168, added=1 new, skipped=167 dupes
+[20:29:00] --- [4/25] pc::Barishal::8203::Sugandia ---
+[20:29:00]   Query: 'restaurant in Sugandia 8203, Barishal, Bangladesh'
+[20:29:14]   Query: 'biryani in Sugandia 8203, Barishal, Bangladesh'
+[20:29:31]   Query: 'cafe in Sugandia 8203, Barishal, Bangladesh'
+[20:29:47]   Query: 'fast food in Sugandia 8203, Barishal, Bangladesh'
+[20:30:00]   Query: 'sweetshop in Sugandia 8203, Barishal, Bangladesh'
+[20:30:13] DONE Sugandia (Barishal): scraped=137, added=2 new, skipped=135 dupes
+[20:30:15] --- [5/25] pc::Barishal::8204::Patang ---
+[20:30:15]   Query: 'restaurant in Patang 8204, Barishal, Bangladesh'
+[20:30:27]   Query: 'biryani in Patang 8204, Barishal, Bangladesh'
+[20:30:42]   Query: 'cafe in Patang 8204, Barishal, Bangladesh'
+[20:30:52]   Query: 'fast food in Patang 8204, Barishal, Bangladesh'
+[20:31:03]   Query: 'sweetshop in Patang 8204, Barishal, Bangladesh'
+[20:31:12] DONE Patang (Barishal): scraped=114, added=5 new, skipped=109 dupes
+[20:31:14] --- [6/25] pc::Barishal::8205::Kashipur ---
+[20:31:14]   Query: 'restaurant in Kashipur 8205, Barishal, Bangladesh'
+[20:31:24]   Query: 'biryani in Kashipur 8205, Barishal, Bangladesh'
+[20:31:39]   Query: 'cafe in Kashipur 8205, Barishal, Bangladesh'
+[20:31:53]   Query: 'fast food in Kashipur 8205, Barishal, Bangladesh'
+[20:32:08]   Query: 'sweetshop in Kashipur 8205, Barishal, Bangladesh'
+[20:32:19] DONE Kashipur (Barishal): scraped=166, added=2 new, skipped=164 dupes
+[20:32:21] --- [7/25] pc::Barishal::8206::Jaguarhat ---
+[20:32:21]   Query: 'restaurant in Jaguarhat 8206, Barishal, Bangladesh'
+[20:32:34]   Query: 'biryani in Jaguarhat 8206, Barishal, Bangladesh'
+[20:32:51]   Query: 'cafe in Jaguarhat 8206, Barishal, Bangladesh'
+[20:33:06]   Query: 'fast food in Jaguarhat 8206, Barishal, Bangladesh'
+[20:33:25]   Query: 'sweetshop in Jaguarhat 8206, Barishal, Bangladesh'
+[20:33:32] DONE Jaguarhat (Barishal): scraped=103, added=4 new, skipped=99 dupes
+[20:33:35] --- [8/25] pc::Barishal::8230::Gouranadi ---
+[20:33:35]   Query: 'restaurant in Gouranadi 8230, Barishal, Bangladesh'
+[20:33:49]   Query: 'biryani in Gouranadi 8230, Barishal, Bangladesh'
+[20:33:58]   Query: 'cafe in Gouranadi 8230, Barishal, Bangladesh'
+[20:34:13]   Query: 'fast food in Gouranadi 8230, Barishal, Bangladesh'
+[20:34:25]   Query: 'sweetshop in Gouranadi 8230, Barishal, Bangladesh'
+[20:34:34] DONE Gouranadi (Barishal): scraped=113, added=43 new, skipped=70 dupes
+[20:34:37] --- [9/25] pc::Barishal::8231::Tarki Bandar ---
+[20:34:37]   Query: 'restaurant in Tarki Bandar 8231, Barishal, Bangladesh'
+[20:34:50]   Query: 'biryani in Tarki Bandar 8231, Barishal, Bangladesh'
+[20:35:05]   Query: 'cafe in Tarki Bandar 8231, Barishal, Bangladesh'
+[20:35:21]   Query: 'fast food in Tarki Bandar 8231, Barishal, Bangladesh'
+[20:35:36]   Query: 'sweetshop in Tarki Bandar 8231, Barishal, Bangladesh'
+[20:35:50] DONE Tarki Bandar (Barishal): scraped=168, added=5 new, skipped=163 dupes
+[20:35:53] --- [10/25] pc::Barishal::8232::Kashemabad ---
+[20:35:53]   Query: 'restaurant in Kashemabad 8232, Barishal, Bangladesh'
+[20:36:03]   Query: 'biryani in Kashemabad 8232, Barishal, Bangladesh'
+[20:36:31]   Query: 'cafe in Kashemabad 8232, Barishal, Bangladesh'
+[20:36:48]   Query: 'fast food in Kashemabad 8232, Barishal, Bangladesh'
+[20:36:57]   Query: 'sweetshop in Kashemabad 8232, Barishal, Bangladesh'
+[20:37:11] DONE Kashemabad (Barishal): scraped=94, added=29 new, skipped=65 dupes
+[20:37:13] --- [11/25] pc::Barishal::8233::Batajor ---
+[20:37:13]   Query: 'restaurant in Batajor 8233, Barishal, Bangladesh'
+[20:37:28]   Query: 'biryani in Batajor 8233, Barishal, Bangladesh'
+[20:37:55]   Query: 'cafe in Batajor 8233, Barishal, Bangladesh'
+[20:38:12]   Query: 'fast food in Batajor 8233, Barishal, Bangladesh'
+[20:38:26]   Query: 'sweetshop in Batajor 8233, Barishal, Bangladesh'
+[20:38:43] DONE Batajor (Barishal): scraped=143, added=25 new, skipped=118 dupes
+[20:38:45] --- [12/25] pc::Barishal::8270::Mahendiganj ---
+[20:38:45]   Query: 'restaurant in Mahendiganj 8270, Barishal, Bangladesh'
+[20:38:58]   Query: 'biryani in Mahendiganj 8270, Barishal, Bangladesh'
+[20:39:30]   Query: 'cafe in Mahendiganj 8270, Barishal, Bangladesh'
+[20:39:45]   Query: 'fast food in Mahendiganj 8270, Barishal, Bangladesh'
+[20:39:59]   Query: 'sweetshop in Mahendiganj 8270, Barishal, Bangladesh'
+[20:40:14] DONE Mahendiganj (Barishal): scraped=179, added=2 new, skipped=177 dupes
+[20:40:17] --- [13/25] pc::Barishal::8271::Laskarpur ---
+[20:40:17]   Query: 'restaurant in Laskarpur 8271, Barishal, Bangladesh'
+[20:40:30]   Query: 'biryani in Laskarpur 8271, Barishal, Bangladesh'
+[20:40:45]   Query: 'cafe in Laskarpur 8271, Barishal, Bangladesh'
+[20:41:00]   Query: 'fast food in Laskarpur 8271, Barishal, Bangladesh'
+[20:41:14]   Query: 'sweetshop in Laskarpur 8271, Barishal, Bangladesh'
+[20:41:29] DONE Laskarpur (Barishal): scraped=168, added=2 new, skipped=166 dupes
+[20:41:32] --- [14/25] pc::Barishal::8272::Ulania ---
+[20:41:32]   Query: 'restaurant in Ulania 8272, Barishal, Bangladesh'
+[20:41:54]   Query: 'biryani in Ulania 8272, Barishal, Bangladesh'
+[20:42:08]   Query: 'cafe in Ulania 8272, Barishal, Bangladesh'
+[20:42:24]   Query: 'fast food in Ulania 8272, Barishal, Bangladesh'
+[20:42:38]   Query: 'sweetshop in Ulania 8272, Barishal, Bangladesh'
+[20:42:53] DONE Ulania (Barishal): scraped=167, added=2 new, skipped=165 dupes
+[20:42:56] --- [15/25] pc::Barishal::8273::Nalgora ---
+[20:42:56]   Query: 'restaurant in Nalgora 8273, Barishal, Bangladesh'
+[20:43:10]   Query: 'biryani in Nalgora 8273, Barishal, Bangladesh'
+[20:43:25]   Query: 'cafe in Nalgora 8273, Barishal, Bangladesh'
+[20:43:40]   Query: 'fast food in Nalgora 8273, Barishal, Bangladesh'
+[20:43:53]   Query: 'sweetshop in Nalgora 8273, Barishal, Bangladesh'
+[20:44:10] DONE Nalgora (Barishal): scraped=170, added=2 new, skipped=168 dupes
+[20:44:12] --- [16/25] pc::Barishal::8274::Langutia ---
+[20:44:12]   Query: 'restaurant in Langutia 8274, Barishal, Bangladesh'
+[20:44:26]   Query: 'biryani in Langutia 8274, Barishal, Bangladesh'
+[20:44:40]   Query: 'cafe in Langutia 8274, Barishal, Bangladesh'
+[20:44:55]   Query: 'fast food in Langutia 8274, Barishal, Bangladesh'
+[20:45:11]   Query: 'sweetshop in Langutia 8274, Barishal, Bangladesh'
+[20:45:30] DONE Langutia (Barishal): scraped=170, added=2 new, skipped=168 dupes
+[20:45:33] --- [17/25] pc::Barishal::8250::Muladi ---
+[20:45:33]   Query: 'restaurant in Muladi 8250, Barishal, Bangladesh'
+[20:45:48]   Query: 'biryani in Muladi 8250, Barishal, Bangladesh'
+[20:46:04]   Query: 'cafe in Muladi 8250, Barishal, Bangladesh'
+[20:46:20]   Query: 'fast food in Muladi 8250, Barishal, Bangladesh'
+[20:46:40]   Query: 'sweetshop in Muladi 8250, Barishal, Bangladesh'
+[20:46:56] DONE Muladi (Barishal): scraped=200, added=3 new, skipped=197 dupes
+[20:46:58] --- [18/25] pc::Barishal::8251::Kazirchar ---
+[20:46:58]   Query: 'restaurant in Kazirchar 8251, Barishal, Bangladesh'
+[20:47:16]   Query: 'biryani in Kazirchar 8251, Barishal, Bangladesh'
+[20:47:40]   Query: 'cafe in Kazirchar 8251, Barishal, Bangladesh'
+[20:48:02]   Query: 'fast food in Kazirchar 8251, Barishal, Bangladesh'
+[20:48:26]   Query: 'sweetshop in Kazirchar 8251, Barishal, Bangladesh'
+[20:48:42] DONE Kazirchar (Barishal): scraped=168, added=5 new, skipped=163 dupes
+[20:48:45] --- [19/25] pc::Barishal::8252::Charkalekhan ---
+[20:48:45]   Query: 'restaurant in Charkalekhan 8252, Barishal, Bangladesh'
+[20:49:00]   Query: 'biryani in Charkalekhan 8252, Barishal, Bangladesh'
+[20:49:18]   Query: 'cafe in Charkalekhan 8252, Barishal, Bangladesh'
+[20:49:34]   Query: 'fast food in Charkalekhan 8252, Barishal, Bangladesh'
+[20:49:49]   Query: 'sweetshop in Charkalekhan 8252, Barishal, Bangladesh'
+[20:50:08] FAILED pc::Barishal::8252::Charkalekhan: 127.0.0.1:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6b12cd39ce2028a99f768cfd, topology_type: Single, servers: [<ServerDescription ('127.0.0.1', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('127.0.0.1:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+Traceback (most recent call last):
+  File "/Users/istiakahmmedbishal/Desktop/JobHunt/scraper/upazila_restaurant_scraper.py", line 776, in iterate_jobs
+    status = run_cell(job, page)
+  File "/Users/istiakahmmedbishal/Desktop/JobHunt/scraper/upazila_restaurant_scraper.py", line 711, in run_cell
+    added, dups = ingest_leads_direct(
+  File "/Users/istiakahmmedbishal/Desktop/JobHunt/scraper/mongo_ingest.py", line 196, in ingest_leads_direct
+    ensure_indexes_and_backfill(db)
+  File "/Users/istiakahmmedbishal/Desktop/JobHunt/scraper/mongo_ingest.py", line 138, in ensure_indexes_and_backfill
+    leads.create_index("placeId")
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/collection.py", line 2369, in create_index
+    return (self._create_indexes([index], session, **cmd_options))[0]
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/_csot.py", line 126, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/collection.py", line 2251, in _create_indexes
+    return self.database.client._retryable_write(False, inner, session, _Op.CREATE_INDEXES)
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 2099, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 1969, in _retry_with_session
+    return self._retry_internal(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/_csot.py", line 126, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 2009, in _retry_internal
+    return _ClientConnectionRetryable(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 2890, in run
+    res = self._read() if self._is_read else self._write()
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 3087, in _write
+    self._server = self._get_server()
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 3063, in _get_server
+    return self._client._select_server(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 1862, in _select_server
+    server = topology.select_server(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/topology.py", line 357, in select_server
+    server = self._select_server(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/topology.py", line 331, in _select_server
+    servers = self.select_servers(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/topology.py", line 249, in select_servers
+    server_descriptions = self._select_servers_loop(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/topology.py", line 297, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: 127.0.0.1:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6b12cd39ce2028a99f768cfd, topology_type: Single, servers: [<ServerDescription ('127.0.0.1', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('127.0.0.1:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/istiakahmmedbishal/Desktop/JobHunt/scraper/upazila_restaurant_scraper.py", line 819, in <module>
+    main()
+  File "/Users/istiakahmmedbishal/Desktop/JobHunt/scraper/upazila_restaurant_scraper.py", line 805, in main
+    iterate_jobs(page)
+  File "/Users/istiakahmmedbishal/Desktop/JobHunt/scraper/upazila_restaurant_scraper.py", line 782, in iterate_jobs
+    mark_job(job["upazilaKey"], "failed", str(e)[:300])
+  File "/Users/istiakahmmedbishal/Desktop/JobHunt/scraper/upazila_restaurant_scraper.py", line 658, in mark_job
+    db["scrapejobs"].update_one({"upazilaKey": ukey}, upd)
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/collection.py", line 1314, in update_one
+    self._update_retryable(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/collection.py", line 1098, in _update_retryable
+    return self._database.client._retryable_write(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 2099, in _retryable_write
+    return self._retry_with_session(retryable, func, s, bulk, operation, operation_id)
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 1969, in _retry_with_session
+    return self._retry_internal(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/_csot.py", line 126, in csot_wrapper
+    return func(self, *args, **kwargs)
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 2009, in _retry_internal
+    return _ClientConnectionRetryable(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 2890, in run
+    res = self._read() if self._is_read else self._write()
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 3087, in _write
+    self._server = self._get_server()
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 3063, in _get_server
+    return self._client._select_server(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/mongo_client.py", line 1862, in _select_server
+    server = topology.select_server(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/topology.py", line 357, in select_server
+    server = self._select_server(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/topology.py", line 331, in _select_server
+    servers = self.select_servers(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/topology.py", line 249, in select_servers
+    server_descriptions = self._select_servers_loop(
+  File "/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/pymongo/synchronous/topology.py", line 297, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: 127.0.0.1:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 5.0s, Topology Description: <TopologyDescription id: 6b12cd39ce2028a99f768cfd, topology_type: Single, servers: [<ServerDescription ('127.0.0.1', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('127.0.0.1:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+[2026-12-04 22:24:08] Starting scheduled 20-postcode batch...
+/Users/istiakahmmedbishal/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+[22:24:09] Starting playwright_xhr | worker=Istiaks-MacBook-Air.local | grid=postcode | cells=20 | keywords=['restaurant', 'biryani', 'cafe', 'fast food', 'sweet shop', 'bakery', 'general store', 'supermarket'] | direct_mongo=True
+[22:24:19] --- [1/20] pc::Barishal::8252::Charkalekhan ---
+[22:24:19]   Query: 'restaurant in Charkalekhan 8252, Barishal, Bangladesh'
+[22:24:38]   Query: 'biryani in Charkalekhan 8252, Barishal, Bangladesh'
+[22:24:53]   Query: 'cafe in Charkalekhan 8252, Barishal, Bangladesh'
+[22:25:10]   Query: 'fast food in Charkalekhan 8252, Barishal, Bangladesh'
+[22:25:30]   Query: 'sweet shop in Charkalekhan 8252, Barishal, Bangladesh'
+[22:25:47]   Query: 'bakery in Charkalekhan 8252, Barishal, Bangladesh'
+[22:26:04]   Query: 'general store in Charkalekhan 8252, Barishal, Bangladesh'
+[22:26:22]   Query: 'supermarket in Charkalekhan 8252, Barishal, Bangladesh'
+[22:26:41] DONE Charkalekhan (Barishal): scraped=429, added=8 new, skipped=421 dupes
+[22:26:43] --- [2/20] pc::Barishal::8280::Sahebganj ---
+[22:26:43]   Query: 'restaurant in Sahebganj 8280, Barishal, Bangladesh'
+[22:26:58]   Query: 'biryani in Sahebganj 8280, Barishal, Bangladesh'
+[22:27:20]   Query: 'cafe in Sahebganj 8280, Barishal, Bangladesh'
+[22:27:46]   Query: 'fast food in Sahebganj 8280, Barishal, Bangladesh'
+[22:28:05]   Query: 'sweet shop in Sahebganj 8280, Barishal, Bangladesh'
+[22:28:17]   Query: 'bakery in Sahebganj 8280, Barishal, Bangladesh'
+[22:28:36]   Query: 'general store in Sahebganj 8280, Barishal, Bangladesh'
+[22:28:45]   Query: 'supermarket in Sahebganj 8280, Barishal, Bangladesh'
+[22:28:53] DONE Sahebganj (Barishal): scraped=106, added=46 new, skipped=60 dupes
+[22:28:55] --- [3/20] pc::Barishal::8281::Charamandi ---
+[22:28:55]   Query: 'restaurant in Charamandi 8281, Barishal, Bangladesh'
+[22:29:12]   Query: 'biryani in Charamandi 8281, Barishal, Bangladesh'
+[22:29:32]   Query: 'cafe in Charamandi 8281, Barishal, Bangladesh'
+[22:29:49]   Query: 'fast food in Charamandi 8281, Barishal, Bangladesh'
+[22:30:07]   Query: 'sweet shop in Charamandi 8281, Barishal, Bangladesh'
+[22:30:24]   Query: 'bakery in Charamandi 8281, Barishal, Bangladesh'
+[22:30:43]   Query: 'general store in Charamandi 8281, Barishal, Bangladesh'
+[22:31:01]   Query: 'supermarket in Charamandi 8281, Barishal, Bangladesh'
+[22:31:21] DONE Charamandi (Barishal): scraped=432, added=3 new, skipped=429 dupes
+[22:31:22] --- [4/20] pc::Barishal::8282::Padri Shibpur ---
+[22:31:22]   Query: 'restaurant in Padri Shibpur 8282, Barishal, Bangladesh'
+[22:31:40]   Query: 'biryani in Padri Shibpur 8282, Barishal, Bangladesh'
+[22:31:50]   Query: 'cafe in Padri Shibpur 8282, Barishal, Bangladesh'
+[22:32:08]   Query: 'fast food in Padri Shibpur 8282, Barishal, Bangladesh'
+[22:32:16]   Query: 'sweet shop in Padri Shibpur 8282, Barishal, Bangladesh'
+[22:32:31]   Query: 'bakery in Padri Shibpur 8282, Barishal, Bangladesh'
+[22:32:49]   Query: 'general store in Padri Shibpur 8282, Barishal, Bangladesh'
+[22:33:06]   Query: 'supermarket in Padri Shibpur 8282, Barishal, Bangladesh'
+[22:33:27] DONE Padri Shibpur (Barishal): scraped=321, added=103 new, skipped=218 dupes
+[22:33:29] --- [5/20] pc::Barishal::8283::Shialguni ---
+[22:33:29]   Query: 'restaurant in Shialguni 8283, Barishal, Bangladesh'
+[22:33:48]   Query: 'biryani in Shialguni 8283, Barishal, Bangladesh'
+[22:34:09]   Query: 'cafe in Shialguni 8283, Barishal, Bangladesh'
+[22:34:26]   Query: 'fast food in Shialguni 8283, Barishal, Bangladesh'
+[22:34:43]   Query: 'sweet shop in Shialguni 8283, Barishal, Bangladesh'
+[22:35:02]   Query: 'bakery in Shialguni 8283, Barishal, Bangladesh'
+[22:35:21]   Query: 'general store in Shialguni 8283, Barishal, Bangladesh'
+[22:35:36]   Query: 'supermarket in Shialguni 8283, Barishal, Bangladesh'
+[22:35:55] DONE Shialguni (Barishal): scraped=381, added=4 new, skipped=377 dupes
+[22:35:58] --- [6/20] pc::Barishal::8284::kalaskati ---
+[22:35:58]   Query: 'restaurant in kalaskati 8284, Barishal, Bangladesh'
+[22:36:19]   Query: 'biryani in kalaskati 8284, Barishal, Bangladesh'
+[22:36:27]   Query: 'cafe in kalaskati 8284, Barishal, Bangladesh'
+[22:36:45]   Query: 'fast food in kalaskati 8284, Barishal, Bangladesh'
+[22:37:04]   Query: 'sweet shop in kalaskati 8284, Barishal, Bangladesh'
+[22:37:21]   Query: 'bakery in kalaskati 8284, Barishal, Bangladesh'
+[22:37:41]   Query: 'general store in kalaskati 8284, Barishal, Bangladesh'
+[22:37:59]   Query: 'supermarket in kalaskati 8284, Barishal, Bangladesh'
+[22:38:18] DONE kalaskati (Barishal): scraped=423, added=3 new, skipped=420 dupes
+[22:38:20] --- [7/20] pc::Barishal::8220::Uzirpur ---
+[22:38:20]   Query: 'restaurant in Uzirpur 8220, Barishal, Bangladesh'
+[22:38:41]   Query: 'biryani in Uzirpur 8220, Barishal, Bangladesh'
+[22:39:00]   Query: 'cafe in Uzirpur 8220, Barishal, Bangladesh'
+[22:39:18]   Query: 'fast food in Uzirpur 8220, Barishal, Bangladesh'
+[22:39:40]   Query: 'sweet shop in Uzirpur 8220, Barishal, Bangladesh'
+[22:39:56]   Query: 'bakery in Uzirpur 8220, Barishal, Bangladesh'
+[22:40:14]   Query: 'general store in Uzirpur 8220, Barishal, Bangladesh'
+[22:40:34]   Query: 'supermarket in Uzirpur 8220, Barishal, Bangladesh'
+[22:40:54] DONE Uzirpur (Barishal): scraped=470, added=2 new, skipped=468 dupes
+[22:40:56] --- [8/20] pc::Barishal::8221::Dhamura ---
+[22:40:56]   Query: 'restaurant in Dhamura 8221, Barishal, Bangladesh'
+[22:41:14]   Query: 'biryani in Dhamura 8221, Barishal, Bangladesh'
+[22:41:32]   Query: 'cafe in Dhamura 8221, Barishal, Bangladesh'
+[22:41:54]   Query: 'fast food in Dhamura 8221, Barishal, Bangladesh'
+[22:42:13]   Query: 'sweet shop in Dhamura 8221, Barishal, Bangladesh'
+[22:42:26]   Query: 'bakery in Dhamura 8221, Barishal, Bangladesh'
+[22:42:44]   Query: 'general store in Dhamura 8221, Barishal, Bangladesh'
+[22:43:01]   Query: 'supermarket in Dhamura 8221, Barishal, Bangladesh'
+[22:43:21] DONE Dhamura (Barishal): scraped=480, added=3 new, skipped=477 dupes
+[22:43:23] --- [9/20] pc::Barishal::8222::Jugirkanda ---
+[22:43:23]   Query: 'restaurant in Jugirkanda 8222, Barishal, Bangladesh'
+[22:43:37]   Query: 'biryani in Jugirkanda 8222, Barishal, Bangladesh'
+[22:43:47]   Query: 'cafe in Jugirkanda 8222, Barishal, Bangladesh'
+[22:44:03]   Query: 'fast food in Jugirkanda 8222, Barishal, Bangladesh'
+[22:44:20]   Query: 'sweet shop in Jugirkanda 8222, Barishal, Bangladesh'
+[22:44:28]   Query: 'bakery in Jugirkanda 8222, Barishal, Bangladesh'
+[22:44:45]   Query: 'general store in Jugirkanda 8222, Barishal, Bangladesh'
+[22:45:05]   Query: 'supermarket in Jugirkanda 8222, Barishal, Bangladesh'
+[22:45:24] DONE Jugirkanda (Barishal): scraped=341, added=83 new, skipped=258 dupes
+[22:45:25] --- [10/20] pc::Barishal::8223::Dakuarhat ---
+[22:45:25]   Query: 'restaurant in Dakuarhat 8223, Barishal, Bangladesh'
+[22:45:45]   Query: 'biryani in Dakuarhat 8223, Barishal, Bangladesh'
+[22:45:55]   Query: 'cafe in Dakuarhat 8223, Barishal, Bangladesh'
+[22:46:12]   Query: 'fast food in Dakuarhat 8223, Barishal, Bangladesh'
+[22:46:29]   Query: 'sweet shop in Dakuarhat 8223, Barishal, Bangladesh'
+[22:46:46]   Query: 'bakery in Dakuarhat 8223, Barishal, Bangladesh'
+[22:47:03]   Query: 'general store in Dakuarhat 8223, Barishal, Bangladesh'
+[22:47:21]   Query: 'supermarket in Dakuarhat 8223, Barishal, Bangladesh'
+[22:47:39] DONE Dakuarhat (Barishal): scraped=425, added=2 new, skipped=423 dupes
+[22:47:42] --- [11/20] pc::Barishal::8224::Shikarpur ---
+[22:47:42]   Query: 'restaurant in Shikarpur 8224, Barishal, Bangladesh'
+[22:48:00]   Query: 'biryani in Shikarpur 8224, Barishal, Bangladesh'
+[22:48:19]   Query: 'cafe in Shikarpur 8224, Barishal, Bangladesh'
+[22:48:38]   Query: 'fast food in Shikarpur 8224, Barishal, Bangladesh'
+[22:48:51]   Query: 'sweet shop in Shikarpur 8224, Barishal, Bangladesh'
+[22:49:09]   Query: 'bakery in Shikarpur 8224, Barishal, Bangladesh'
+[22:49:27]   Query: 'general store in Shikarpur 8224, Barishal, Bangladesh'
+[22:49:46]   Query: 'supermarket in Shikarpur 8224, Barishal, Bangladesh'
+[22:50:05] DONE Shikarpur (Barishal): scraped=428, added=2 new, skipped=426 dupes
+[22:50:08] --- [12/20] pc::Bhola::8300::Bhola Sadar ---
+[22:50:08]   Query: 'restaurant in Bhola Sadar 8300, Bhola, Bangladesh'
+[22:50:26]   Query: 'biryani in Bhola Sadar 8300, Bhola, Bangladesh'
+[22:50:44]   Query: 'cafe in Bhola Sadar 8300, Bhola, Bangladesh'
+[22:51:04]   Query: 'fast food in Bhola Sadar 8300, Bhola, Bangladesh'
+[22:51:20]   Query: 'sweet shop in Bhola Sadar 8300, Bhola, Bangladesh'
+[22:51:32]   Query: 'bakery in Bhola Sadar 8300, Bhola, Bangladesh'
+[22:51:49]   Query: 'general store in Bhola Sadar 8300, Bhola, Bangladesh'
+[22:52:06]   Query: 'supermarket in Bhola Sadar 8300, Bhola, Bangladesh'
+[22:52:25] DONE Bhola Sadar (Bhola): scraped=416, added=184 new, skipped=232 dupes
+[22:52:28] --- [13/20] pc::Bhola::8301::Joynagar ---
+[22:52:28]   Query: 'restaurant in Joynagar 8301, Bhola, Bangladesh'
+[22:52:43]   Query: 'biryani in Joynagar 8301, Bhola, Bangladesh'
+[22:52:55]   Query: 'cafe in Joynagar 8301, Bhola, Bangladesh'
+[22:53:13]   Query: 'fast food in Joynagar 8301, Bhola, Bangladesh'
+[22:53:33]   Query: 'sweet shop in Joynagar 8301, Bhola, Bangladesh'
+[22:53:43]   Query: 'bakery in Joynagar 8301, Bhola, Bangladesh'
+[22:53:50]   Query: 'general store in Joynagar 8301, Bhola, Bangladesh'
+[22:54:01]   Query: 'supermarket in Joynagar 8301, Bhola, Bangladesh'
+[22:54:10] DONE Joynagar (Bhola): scraped=81, added=48 new, skipped=33 dupes
+[22:54:12] --- [14/20] pc::Bhola::8320::Borhanuddin UPO ---
+[22:54:12]   Query: 'restaurant in Borhanuddin UPO 8320, Bhola, Bangladesh'
+[22:54:32]   Query: 'biryani in Borhanuddin UPO 8320, Bhola, Bangladesh'
+[22:54:41]   Query: 'cafe in Borhanuddin UPO 8320, Bhola, Bangladesh'
+[22:54:59]   Query: 'fast food in Borhanuddin UPO 8320, Bhola, Bangladesh'
+[22:55:17]   Query: 'sweet shop in Borhanuddin UPO 8320, Bhola, Bangladesh'
+[22:55:23]   Query: 'bakery in Borhanuddin UPO 8320, Bhola, Bangladesh'
+[22:55:32]   Query: 'general store in Borhanuddin UPO 8320, Bhola, Bangladesh'
+[22:55:42]   Query: 'supermarket in Borhanuddin UPO 8320, Bhola, Bangladesh'
+[22:56:02] DONE Borhanuddin UPO (Bhola): scraped=206, added=72 new, skipped=134 dupes
+[22:56:04] --- [15/20] pc::Bhola::8321::Mirzakalu ---
+[22:56:05]   Query: 'restaurant in Mirzakalu 8321, Bhola, Bangladesh'
+[22:56:24]   Query: 'biryani in Mirzakalu 8321, Bhola, Bangladesh'
+[22:56:39]   Query: 'cafe in Mirzakalu 8321, Bhola, Bangladesh'
+[22:57:00]   Query: 'fast food in Mirzakalu 8321, Bhola, Bangladesh'
+[22:57:18]   Query: 'sweet shop in Mirzakalu 8321, Bhola, Bangladesh'
+[22:57:46]   Query: 'bakery in Mirzakalu 8321, Bhola, Bangladesh'
+[22:58:04]   Query: 'general store in Mirzakalu 8321, Bhola, Bangladesh'
+[22:58:22]   Query: 'supermarket in Mirzakalu 8321, Bhola, Bangladesh'
+[22:58:43] DONE Mirzakalu (Bhola): scraped=405, added=85 new, skipped=320 dupes
+[22:58:46] --- [16/20] pc::Bhola::8340::Charfashion ---
+[22:58:46]   Query: 'restaurant in Charfashion 8340, Bhola, Bangladesh'
+[22:59:04]   Query: 'biryani in Charfashion 8340, Bhola, Bangladesh'
+[22:59:20]   Query: 'cafe in Charfashion 8340, Bhola, Bangladesh'
+[22:59:40]   Query: 'fast food in Charfashion 8340, Bhola, Bangladesh'
+[22:59:59]   Query: 'sweet shop in Charfashion 8340, Bhola, Bangladesh'
+[23:00:11]   Query: 'bakery in Charfashion 8340, Bhola, Bangladesh'
+[23:00:18]   Query: 'general store in Charfashion 8340, Bhola, Bangladesh'
+[23:00:32]   Query: 'supermarket in Charfashion 8340, Bhola, Bangladesh'
+[23:00:47] DONE Charfashion (Bhola): scraped=133, added=9 new, skipped=124 dupes
+[23:00:49] --- [17/20] pc::Bhola::8341::Dularhat ---
+[23:00:49]   Query: 'restaurant in Dularhat 8341, Bhola, Bangladesh'
+[23:01:07]   Query: 'biryani in Dularhat 8341, Bhola, Bangladesh'
+[23:01:17]   Query: 'cafe in Dularhat 8341, Bhola, Bangladesh'
+[23:01:32]   Query: 'fast food in Dularhat 8341, Bhola, Bangladesh'
+[23:01:51]   Query: 'sweet shop in Dularhat 8341, Bhola, Bangladesh'
+[23:01:57]   Query: 'bakery in Dularhat 8341, Bhola, Bangladesh'
+[23:02:08]   Query: 'general store in Dularhat 8341, Bhola, Bangladesh'
+[23:02:27]   Query: 'supermarket in Dularhat 8341, Bhola, Bangladesh'
+[23:02:38] DONE Dularhat (Bhola): scraped=41, added=5 new, skipped=36 dupes
+[23:02:41] --- [18/20] pc::Bhola::8342::Keramatganj ---
+[23:02:41]   Query: 'restaurant in Keramatganj 8342, Bhola, Bangladesh'
+[23:02:59]   Query: 'biryani in Keramatganj 8342, Bhola, Bangladesh'
+[23:03:17]   Query: 'cafe in Keramatganj 8342, Bhola, Bangladesh'
+[23:03:38]   Query: 'fast food in Keramatganj 8342, Bhola, Bangladesh'
+[23:04:02]   Query: 'sweet shop in Keramatganj 8342, Bhola, Bangladesh'
+[23:04:13]   Query: 'bakery in Keramatganj 8342, Bhola, Bangladesh'
+[23:04:32]   Query: 'general store in Keramatganj 8342, Bhola, Bangladesh'
+[23:04:50]   Query: 'supermarket in Keramatganj 8342, Bhola, Bangladesh'
+[23:05:11] DONE Keramatganj (Bhola): scraped=412, added=21 new, skipped=391 dupes
+[23:05:13] --- [19/20] pc::Bhola::8310::Doulatkhan ---
+[23:05:13]   Query: 'restaurant in Doulatkhan 8310, Bhola, Bangladesh'
+[23:05:31]   Query: 'biryani in Doulatkhan 8310, Bhola, Bangladesh'
+[23:05:51]   Query: 'cafe in Doulatkhan 8310, Bhola, Bangladesh'
+[23:06:13]   Query: 'fast food in Doulatkhan 8310, Bhola, Bangladesh'
+[23:06:28]   Query: 'sweet shop in Doulatkhan 8310, Bhola, Bangladesh'
+[23:06:41]   Query: 'bakery in Doulatkhan 8310, Bhola, Bangladesh'
+[23:06:59]   Query: 'general store in Doulatkhan 8310, Bhola, Bangladesh'
+[23:07:19]   Query: 'supermarket in Doulatkhan 8310, Bhola, Bangladesh'
+[23:07:38] DONE Doulatkhan (Bhola): scraped=342, added=11 new, skipped=331 dupes
+[23:07:39] --- [20/20] pc::Bhola::8311::Hajipur ---
+[23:07:39]   Query: 'restaurant in Hajipur 8311, Bhola, Bangladesh'
+[23:08:00]   Query: 'biryani in Hajipur 8311, Bhola, Bangladesh'
+[23:08:19]   Query: 'cafe in Hajipur 8311, Bhola, Bangladesh'
+[23:08:38]   Query: 'fast food in Hajipur 8311, Bhola, Bangladesh'
+[23:08:53]   Query: 'sweet shop in Hajipur 8311, Bhola, Bangladesh'
+[23:09:04]   Query: 'bakery in Hajipur 8311, Bhola, Bangladesh'
+[23:09:14]   Query: 'general store in Hajipur 8311, Bhola, Bangladesh'
+[23:09:32]   Query: 'supermarket in Hajipur 8311, Bhola, Bangladesh'
+[23:09:52] DONE Hajipur (Bhola): scraped=310, added=12 new, skipped=298 dupes
+[23:09:53] Batch complete! Scanned=6582 | Newly added to MongoDB=706
+[2026-12-04 23:09:54] Batch finished. Sleeping 7200s...
